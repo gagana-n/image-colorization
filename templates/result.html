@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Colorized Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f8f8f8;
+            margin-top: 30px;
+        }
+        img {
+            width: 40%;
+            margin: 15px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            text-decoration: none;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Colorized Image</h1>
+    <img src="{{ original }}" alt="Original Image">
+
+    <h1>Original Image</h1>
+    <img src="{{ colorized }}" alt="Colorized Image">
+
+    <br>
+    <a href="/">Colorize Another Image</a>
+</body>
+</html>
